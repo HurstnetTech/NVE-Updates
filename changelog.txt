@@ -1,3 +1,8 @@
+----v1.1.7----
+- Optimised OEP load times.
+- Fixed a rare issue when writing messages in the OEP.
+- Fixed crash caused by attempting to load last messages in the OEP when no previous messages have been saved.
+
 ----v1.1.6----
 - Fixed issue with being unable to retrieve the position list for some accounts.
 
