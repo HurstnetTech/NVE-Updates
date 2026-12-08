@@ -1,3 +1,14 @@
+----v1.1.8----
+- The enter key will now move to the next order entry box, or the next character if on the last order entry box.
+- Ctrl N will now act as a keyboard shortcut for next character and Ctrl L for last character.
+- Moved character number before character name in OEP so it isn't cut off by long names.
+- Fixed issue where some order buttons wouldn't work in the OEP as file references weren't set to be f-strings.
+- Fixed issue where the OEP wouldn't show saved character orders under certain conditions.
+- Fixed crash caused by attempting to move all orders down in the OEP on an account with no positions.
+- Fixed crash caused by failure to detect the game is running by the OEP.
+- Fixed crash caused by a 0-index error for character map locations.
+- Fixed crash caused by undefined character maps when decoding.
+
 ----v1.1.7----
 - Optimised OEP load times.
 - Fixed a rare issue when writing messages in the OEP.
